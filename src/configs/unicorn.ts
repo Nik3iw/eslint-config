@@ -21,7 +21,9 @@ export function unicornConfig(): Config[] {
         "unicorn/iteration-fallback-style": ["warn"],
         // "unicorn/key-name-casing": ["error"],  // Can be enabled for JSON
         // "unicorn/no-array-front-mutation": ["error"],
+        "unicorn/no-async-promise-finally": ["error"],
         // "unicorn/no-barrel-files": ["error"],
+        "unicorn/no-caught-error-message-rewrite": ["error"],
         "unicorn/no-invalid-file-input-accept": ["warn"],
         // "unicorn/no-javascript-url": ["error"], // Can be enabled for HTML
         // "unicorn/no-keyword-prefix": ["error"],
@@ -29,6 +31,7 @@ export function unicornConfig(): Config[] {
         // "unicorn/no-manually-wrapped-comments": ["warn"],
         // "unicorn/no-missing-local-resource": ["warn"],
         "unicorn/no-repeated-call-wrappers": ["error"],
+        "unicorn/no-two-element-array-literal-loop": ["error"],
         "unicorn/no-unnecessary-default-arguments": ["warn"],
         "unicorn/no-unreadable-new-expression": ["error"],
         "unicorn/no-unsafe-dom-html": ["error"],
