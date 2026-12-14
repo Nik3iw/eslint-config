@@ -1,3 +1,9 @@
+## [1.8.0](https://github.com/Nik3iw/eslint-config/compare/v1.7.1...v1.8.0) (2026-12-14)
+
+### Features
+
+* update packages and upgrade unicorn ([7102c3a](https://github.com/Nik3iw/eslint-config/commit/7102c3a5c60a61459bd31686966c2ce3fd3ab31c))
+
 ## [1.7.1](https://github.com/Nik3iw/eslint-config/compare/v1.7.0...v1.7.1) (2026-11-04)
 
 ### Bug Fixes
